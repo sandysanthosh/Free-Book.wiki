@@ -9,4 +9,4 @@ https://www.scribd.com/document/282970610/Java-EE-Development-with-Eclipse-Secon
 
 https://dzone.com/articles/20-books-java-programmers-should-read-in-2018
 
-https://dzone.com/articles/20-books-java-programmers-should-read-in-2018
+http://www.developersbook.com/corejava/interview-questions/corejava-interview-questions-faqs.php
